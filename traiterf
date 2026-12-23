@@ -1,0 +1,67 @@
+ <section class="presentation">
+           <div class="presentation">
+            <h1>HOUNSINOU SENA Toussainte Doris</h1>
+            <h2>Architecte logiciel</h2>
+            <p>Je suis un étudiant passionné par l'informatique, cherchant à devenir un expert en développement logiciel. Mon objectif est de créer des solutions efficaces et innovantes pour résoudre les problèmes technologiques.</p>
+              <a href="apropos.html" class="btn">Découvrir</a>
+              <a href="contact.html" class="btn">Contact</a>
+           </div>
+            <div class="buttons">
+                <img src="image/Snapchat-1488718338.jpg" alt="Photo de HOUNSINOU SENA"  width="250" height="250" id="Photo">
+              
+            </div>
+        </section>
+        <section id="motivation">
+            <h2>Ma motivation du domaine informatique</h2>
+            <p>Depuis toujours, j'ai été fasciné par les possibilités infinies qu'offre l'informatique. Mon choix de cette filière est motivé par ma curiosité et mon désir de contribuer à un monde de plus en plus numérique.</p>
+        </section>
+        <section id="temoignages">
+            <h2>Témoignages</h2>
+            <p>Voici ce que mes parents et camarades pensent de moi.</p>
+            <div class="cards">
+            <div class="card">
+                <img src="image/ava.jpg" alt="Photo d'Avatar" class="avatar" width="100" height="100" >
+                <div class="stars">★★★★★</div>
+                <p>je suis très passionné par son travail et démontre une grande détermination.”</p>
+                <p><strong>kubuck gérard</strong>, Mon papa cheri</p> 
+            </div>
+            <div class="card">       
+                <img src="image/vi.jpg" alt="Photo d'Avatar" class="avatar" width="100" height="100" >
+                <div class="stars">★★★★★</div>
+                <p>je suis tellement gentille et je me concentre souvent sur ce qui me tient à coeur</p>
+                <p><strong>vianney BANDA</strong>, mon meuilleur ami à ESGIS</p>
+            </div>
+            <div class="card">
+                <img src="image/articles/avatar.jpg" alt="Photo d'Avatar" class="avatar" width="100" height="100" >
+                <div class="stars">★★★★★</div>
+                <p>« Un étudiant exceptionnel, toujours prêt à apprendre. »</p>
+                <p><strong>ATIKE isatou</strong>, ma grande soeur</p>
+            </div>
+            </div>
+        </section>
+        <section id="valeurs">
+            <img src="image/articles/mes valeurs.jpg" alt="Valeurs" width="200" height="200" class="valeur">
+           <div class="valeurs">
+            <h2>Mes Valeurs</h2>
+            <p>je possède des valeurs que je sais très bien que grace à eux je peux développer beaucoups de choses dans l'avenir .</p>
+            <div class="list-container">
+                <div class="list-item">
+                    <span class="icon">🔲</span>
+                    <p>Intégrité</p>
+                </div>
+                <div class="list-item">
+                    <span class="icon">🔲</span>
+                    <p>Innovation </p>
+                </div>
+                <div class="list-item">
+                    <span class="icon">🔲</span>
+                    <p>Persévérance </p>
+                </div>
+            </div>
+        </section>
+        <section id="citation">
+            <blockquote>
+                "Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme."  
+                <cite>- Winston Churchill</cite>
+            </blockquote>
+        </section>

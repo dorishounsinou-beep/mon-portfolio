@@ -1,0 +1,21 @@
+<?php
+  if(isset($_GET['page']))
+  {
+     switch($_GET['page'])
+     {
+        case"app":include("apropos.html");
+        break;
+        case"bg":include("blog.html");
+        break;
+        case"ct":include("contact.html");
+        break;
+        case"traiterf":include("tformulaire.php");
+        break;
+        case"view":include("liste.php");
+        break;
+        default:include("accueil.php");
+     }
+  }else{
+    include("accueil.php");
+  }
+?>

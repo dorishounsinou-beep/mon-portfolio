@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Sena Toussainte Doris HOUNSINOU</title>
+  <meta name="description" content="Le blog de Sena Toussainte Doris HOUNSINOU : sport, amour, technologie et société. Dix articles pour prendre le temps d'aller au bout d'une idée.">
+  <meta name="author" content="Sena Toussainte Doris HOUNSINOU">
+  <meta name="theme-color" content="#f6f3ee">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog — Sena Toussainte Doris HOUNSINOU">
+  <meta property="og:description" content="Sport, amour, technologie et société : dix articles à découvrir.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("sena-theme");
+        if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ===== En-tête ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Accueil — Portfolio de Sena Toussainte Doris HOUNSINOU">
+        <img class="brand-logo" src="favicon.svg" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">Sena Doris</span>
+          <span class="brand-sub">HOUNSINOU · HDTS</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="blog.html" class="active" aria-current="page">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Activer le thème sombre" title="Thème sombre" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm nav-cta" href="contact.html">Me contacter</a>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Ouvrir ou fermer le menu" aria-controls="nav-menu" aria-expanded="false">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ===== En-tête de page ===== -->
+    <section class="page-hero">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="index.html">Accueil</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Blog</span>
+        </nav>
+        <h1>Journal, idées &amp; <em>réflexions.</em></h1>
+        <p class="lead">
+          Sport, amour, technologie et société : dix articles pour prendre le temps d'aller au bout d'une idée,
+          d'argumenter et de regarder un sujet sous plusieurs angles.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Articles ===== -->
+    <section class="section" id="articles" aria-labelledby="articles-title">
+      <div class="container">
+        <h2 id="articles-title" class="sr-only">Liste des articles</h2>
+
+        <div class="blog-toolbar reveal">
+          <div class="filter-bar" role="group" aria-label="Filtrer les articles par catégorie" data-filter-bar>
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Tout <span class="count">10</span></button>
+            <button class="filter-btn" type="button" data-filter="sport" aria-pressed="false">Sport <span class="count">3</span></button>
+            <button class="filter-btn" type="button" data-filter="amour" aria-pressed="false">Amour <span class="count">3</span></button>
+            <button class="filter-btn" type="button" data-filter="technologie" aria-pressed="false">Technologie <span class="count">3</span></button>
+            <button class="filter-btn" type="button" data-filter="societe" aria-pressed="false">Société <span class="count">1</span></button>
+          </div>
+          <p class="blog-count" data-post-count aria-live="polite">10 articles affichés sur 10</p>
+        </div>
+
+        <div class="posts-grid" data-stagger>
+          <!-- 1 -->
+          <article class="post-card" data-category="sport">
+            <a class="post-cover" href="articles/article-1.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/basket.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Sport</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>5 min de lecture</span></p>
+              <h3><a href="articles/article-1.html">Les bienfaits du sport sur le corps et l'esprit</a></h3>
+              <p>Santé physique, équilibre mental et lien social : pourquoi bouger un peu chaque jour change vraiment la donne.</p>
+              <a class="link-arrow" href="articles/article-1.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="post-card" data-category="sport">
+            <a class="post-cover" href="articles/article-2.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/course.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Sport</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>7 min de lecture</span></p>
+              <h3><a href="articles/article-2.html">Les défis de la pratique du sport</a></h3>
+              <p>Pression, coût, manque de temps : les obstacles sont réels. Mieux les comprendre pour mieux les surmonter.</p>
+              <a class="link-arrow" href="articles/article-2.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="post-card" data-category="sport">
+            <a class="post-cover" href="articles/article-3.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/ronal.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Sport</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>4 min de lecture</span></p>
+              <h3><a href="articles/article-3.html">La promotion du sport dans la société</a></h3>
+              <p>École, politiques publiques, sensibilisation : comment donner à chacun le goût et les moyens de bouger.</p>
+              <a class="link-arrow" href="articles/article-3.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="post-card" data-category="amour">
+            <a class="post-cover" href="articles/article-4.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/amour.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Amour</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>6 min de lecture</span></p>
+              <h3><a href="articles/article-4.html">L'amour, pilier du bien-être personnel</a></h3>
+              <p>Se sentir soutenu, aimer en retour : ce que les liens affectifs apportent à notre équilibre et à notre santé.</p>
+              <a class="link-arrow" href="articles/article-4.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="post-card" data-category="amour">
+            <a class="post-cover" href="articles/article-5.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/amor.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Amour</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>8 min de lecture</span></p>
+              <h3><a href="articles/article-5.html">L'amour dans la société moderne</a></h3>
+              <p>Entre pression du quotidien, réseaux sociaux et attentes irréalistes, les relations amoureuses sont mises à l'épreuve.</p>
+              <a class="link-arrow" href="articles/article-5.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="post-card" data-category="amour">
+            <a class="post-cover" href="articles/article-6.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/love.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Amour</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>5 min de lecture</span></p>
+              <h3><a href="articles/article-6.html">L'amour, moteur de cohésion sociale</a></h3>
+              <p>Famille, altruisme, solidarité : quand l'amour dépasse la sphère privée pour construire du lien social.</p>
+              <a class="link-arrow" href="articles/article-6.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="post-card" data-category="technologie">
+            <a class="post-cover" href="articles/article-7.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/prog.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Technologie</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>4 min de lecture</span></p>
+              <h3><a href="articles/article-7.html">L'avènement de l'Internet : une révolution à double tranchant</a></h3>
+              <p>Un accès instantané à la connaissance, de nouvelles formes de lien social… mais aussi la désinformation et les questions de vie privée.</p>
+              <a class="link-arrow" href="articles/article-7.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="post-card" data-category="technologie">
+            <a class="post-cover" href="articles/article-8.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/logiciel.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Technologie</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>6 min de lecture</span></p>
+              <h3><a href="articles/article-8.html">Les pièges de l'hyperconnectivité</a></h3>
+              <p>Dépendance, fatigue mentale, protection des données : comment retrouver un rapport sain avec le numérique.</p>
+              <a class="link-arrow" href="articles/article-8.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="post-card" data-category="technologie">
+            <a class="post-cover" href="articles/article-9.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/informatique.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Technologie</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>7 min de lecture</span></p>
+              <h3><a href="articles/article-9.html">Maximiser les avantages d'Internet</a></h3>
+              <p>Éducation, économie, divertissement : adopter une approche réfléchie pour profiter du meilleur du web.</p>
+              <a class="link-arrow" href="articles/article-9.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="post-card" data-category="societe">
+            <a class="post-cover" href="articles/article-10.html" aria-hidden="true" tabindex="-1">
+              <img src="image/articles/guerre.jpg" alt="" width="720" height="450" loading="lazy">
+              <span class="post-cat">Société</span>
+            </a>
+            <div class="post-body">
+              <p class="post-meta"><span>2 novembre 2024</span><span class="dot"></span><span>6 min de lecture</span></p>
+              <h3><a href="articles/article-10.html">Pour et contre la guerre : les arguments</a></h3>
+              <p>Un phénomène complexe qui suscite des débats passionnés. Tour d'horizon des arguments, des coûts humains aux promesses d'innovation.</p>
+              <a class="link-arrow" href="articles/article-10.html">Lire l'article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" data-empty-state>
+          <strong>Aucun article dans cette catégorie pour le moment.</strong>
+          Essayez une autre catégorie ou revenez voir « Tout ».
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Appel à l'action ===== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-content">
+            <span class="eyebrow">Une idée à partager ?</span>
+            <h2>Un sujet vous a interpellé ? Écrivons-en la suite.</h2>
+            <p>Que vous souhaitiez réagir à un article, proposer un sujet ou simplement échanger, votre message est le bienvenu.</p>
+            <div class="cta-actions">
+              <a class="btn btn--light" href="contact.html">
+                M'écrire
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--outline-light" href="apropos.html">En savoir plus sur moi</a>
+            </div>
+          </div>
+          <div class="cta-deco" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Retour à l'accueil">
+            <img class="brand-logo" src="favicon.svg" alt="" width="40" height="40">
+            <span class="brand-text">
+              <span class="brand-name">Sena Doris</span>
+              <span class="brand-sub">HOUNSINOU · HDTS</span>
+            </span>
+          </a>
+          <p>Étudiante en 3ᵉ année IRT à l'ESGIS Bénin, spécialité architecture logicielle. Je conçois des solutions numériques claires, fiables et utiles.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Navigation</h2>
+          <div class="footer-links">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Me retrouver</h2>
+          <div class="footer-contact">
+            <a href="mailto:dorishounsinou@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+              dorishounsinou@gmail.com
+            </a>
+            <a href="tel:+2290155352020">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +229 01 55 35 20 20
+            </a>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Cotonou, Bénin — ESGIS
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> HOUNSINOU Sena Toussainte Doris. Tous droits réservés.</p>
+        <p>Conçu et développé avec soin à Cotonou <span aria-hidden="true">✦</span> <a href="contact.html">Me contacter</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
